@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/cadastro.css">
+    <title>Tela de cadastro com JS</title>
+</head>
+<body>
+    <form autocomplete="off" class="formulario" action="submit" id="formulario">
+        <p class="titulo">Criar conta</p>
+        <p class="subtitulo">Crie a sua conta para ter acesso ao nosso app!</p>
+        <div class="formulario-grupo">
+            <label for="nome">
+                <input type="text" id="nome" placeholder=" " required>
+                <span>Nome</span>
+            </label>
+            <label for="sobrenome">
+                <input type="text" id="sobrenome" placeholder=" " required>
+                <span>Sobrenome</span>
+            </label>  
+            </div>
+            <label for="email">
+                <input type="email" id="email" placeholder=" " required>
+                <span>Email</span>
+            </label>
+            <label for="senha">
+                <input type="password" id="senha" placeholder=" " required>
+                <span>Senha</span>
+            </label>
+            <label for="SenhaConfirma">
+                <input type="password" id="senhaConfirma" placeholder=" " required>
+                <span>Confirme sua senha</span>
+            </label>
+                <button class="botao">Entrar</button>
+                    <p class="signin">Já possui uma conta?</p>
+                    <a href="cadastro.html" class="signin-link">Fazer login</a>
+        <script defer src="js/cadastro.js"></script>
+    </form>
+</body>
+</html>
